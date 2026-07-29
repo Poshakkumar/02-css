@@ -1,0 +1,55 @@
+/* ==========================
+   CSS Specificity & Cascade
+========================== */
+
+/* Element Selector */
+
+p{
+
+    color:blue;
+
+}
+
+/* Class Selector */
+
+.text{
+
+    color:red;
+
+}
+
+/* ID Selector */
+
+#para{
+
+    color:green;
+
+}
+
+/* Source Order Example */
+
+.box p{
+
+    color:purple;
+
+}
+
+.box p{
+
+    font-size:20px;
+
+}
+
+/* Universal Selector */
+
+*{
+
+    font-family:Arial,sans-serif;
+
+}
+
+body{
+
+    padding:40px;
+
+}

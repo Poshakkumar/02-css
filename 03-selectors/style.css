@@ -1,0 +1,75 @@
+/* ==========================
+   CSS Selectors
+========================== */
+
+/* Universal Selector */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* Element Selector */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    padding:40px;
+
+}
+
+p{
+
+    margin:20px 0;
+
+}
+
+/* ID Selector */
+
+#main-heading{
+
+    color:#2563eb;
+
+}
+
+/* Class Selector */
+
+.highlight{
+
+    color:red;
+
+    font-weight:bold;
+
+}
+
+/* Descendant Selector */
+
+div p{
+
+    color:green;
+
+}
+
+/* Attribute Selector */
+
+input[type="text"]{
+
+    padding:10px;
+
+    border:2px solid #2563eb;
+
+}
+
+/* Group Selector */
+
+button,input{
+
+    margin-top:20px;
+
+}
