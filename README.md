@@ -43,7 +43,7 @@ Every topic contains detailed notes, practical implementations, real-world exerc
 ├── 05-inheritance/
 ├── 06-box-model/
 ├── ...
-├── 33-mini-projects/
+├── -mini-projects/
 └── screenshots/
 ```
 
